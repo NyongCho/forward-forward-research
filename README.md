@@ -1,8 +1,10 @@
 # Forward-Forward research
 
-**Sejong University · Summer 2023 · PyTorch**
+**English** · [한국어](README.ko.md) &nbsp; | &nbsp; Sejong University · Summer 2023
 
-Can a classifier score ten candidate digits without processing the same image ten times? This team project explored that question on MNIST. The [separated model](separated-forward/FF2_seperate_model.py) computes image features once, then combines them with a representation of each candidate label.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-C24129?style=flat&logo=pytorch&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-527A10?style=flat&logo=nvidia&logoColor=white)
+
+Can a classifier score ten candidate digits without processing the same image ten times? Our team explored that question on MNIST using PyTorch. The [separated model](separated-forward/FF2_seperate_model.py) computes image features once, then combines them with a representation of each candidate label.
 
 > **Reconstructed archive · December 20, 2026.** The original shared Google Drive export contained source files and experiment notes but no Git history. The eight commits dated June 26 to July 19, 2023 are reconstructed snapshots. Their dates come from file modification metadata. The commit messages, directory layout and documentation were created during archival.
 
