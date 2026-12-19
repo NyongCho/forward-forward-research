@@ -1,0 +1,4 @@
+# Preserve archival bytes across platforms.
+*.py -text
+*.md text eol=lf
+docs/SHA256SUMS text eol=lf

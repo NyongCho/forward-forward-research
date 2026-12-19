@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.npy
+*.pt
+*.pth
+data/
+data1/
+runs/
+results/
+FF2-seperate/
